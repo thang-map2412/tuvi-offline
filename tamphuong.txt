@@ -1,0 +1,14 @@
+cung|xung|tam hợp|số lượt|lệch
+Tý|Ngọ|Thìn, Thân|1728|0
+Sửu|Mùi|Tỵ, Dậu|1728|0
+Dần|Thân|Ngọ, Tuất|1728|0
+Mão|Dậu|Mùi, Hợi|1728|0
+Thìn|Tuất|Thân, Tý|1728|0
+Tỵ|Hợi|Dậu, Sửu|1728|0
+Ngọ|Tý|Tuất, Dần|1728|0
+Mùi|Sửu|Hợi, Mão|1728|0
+Thân|Dần|Tý, Thìn|1728|0
+Dậu|Mão|Sửu, Tỵ|1728|0
+Tuất|Thìn|Dần, Ngọ|1728|0
+Hợi|Tỵ|Mão, Mùi|1728|0
+Tổng 20736 lệch 0
