@@ -39,3 +39,12 @@ dot_bien.log: 7/7 bị bắt (cungNhan ở cả hai loại bản ghi, cungBiXung
 ## Giới hạn
 - oracle.js và tanbien.json do Claude A lập ở phiên trước, sau khi đã đọc mã app: độc lập với kết quả đang kiểm, không phải kiểm chứng của người thứ hai.
 - A-04 (hoi, truc, 30 lời gọi, dap_an.json) không thay đổi, không chạy lại.
+
+## Đính chính phân loại sau rà soát ChatGPT (01/01/2027)
+- Bản tp4.js trước đó cộng `uvLech` vào `VERIFIED_FAIL` và trừ khỏi `UNVERIFIED`. Cách phân loại này sai về ngữ nghĩa.
+- Bản sửa giữ `VERIFIED_PASS`, `VERIFIED_FAIL`, `UNVERIFIED` thành ba nhóm độc lập:
+  - `VERIFIED_FAIL` chỉ đếm lỗi trong các phép đã xác minh.
+  - `UNVERIFIED` giữ toàn bộ số mục chưa có căn cứ xác minh.
+  - Bổ sung `UNVERIFIED_DA_SO`, `UNVERIFIED_KHOP`, `UNVERIFIED_LECH` để thể hiện phần đã đối chiếu và lệch mà không đổi nhãn.
+- Do đó, khi chạy đột biến M5 (sai canPhat), kết quả đúng phải được ghi nhận ở `UNVERIFIED_LECH`, không phải `VERIFIED_FAIL`. Không được gọi M5 là một VERIFIED mutation.
+- Bản sửa đã cập nhật mã trên GitHub. Chưa tuyên bố chạy lại hai phân vùng và bảy đột biến trên bản sửa cho đến khi có log thực tế.
