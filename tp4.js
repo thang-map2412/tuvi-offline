@@ -64,9 +64,9 @@ for(let y=1924;y<1984;y++)for(let m=1;m<=12;m++)for(let g=0;g<12;g++)for(const n
  const g3=[];c.vietLinhVuc(L,g3);banGhi(L,'căn cứ lĩnh vực',g3);
 }
 const tong=Object.values(dem).reduce((p,v)=>p+v,0),saiV=Object.entries(loi).filter(([k])=>k in dem).reduce((p,[,v])=>p+v,0);
-const uvTong=Object.values(uv).reduce((p,v)=>p+v.soMuc,0),uvLech=Object.values(uv).reduce((p,v)=>p+v.daSo-v.khop,0);
+const uvTong=Object.values(uv).reduce((p,v)=>p+v.soMuc,0),uvDaSo=Object.values(uv).reduce((p,v)=>p+v.daSo,0),uvKhop=Object.values(uv).reduce((p,v)=>p+v.khop,0),uvLech=uvDaSo-uvKhop;
 const kq={dauVao:process.argv[2],phanVung:+(process.argv[4]||0),soPhanVung:STEP,soLa:la,viTriMenh:menhSet.size,viTriThan:thanSet.size,
- VERIFIED_PASS:tong-saiV,VERIFIED_FAIL:saiV+uvLech,UNVERIFIED:uvTong-uvLech,verified:Object.fromEntries(Object.entries(dem).map(([k,v])=>[k,{tong:v,loi:loi[k]||0}])),unverified:uv,hienDien_khongTinhPASS:hd};
+ VERIFIED_PASS:tong-saiV,VERIFIED_FAIL:saiV,UNVERIFIED:uvTong,UNVERIFIED_DA_SO:uvDaSo,UNVERIFIED_KHOP:uvKhop,UNVERIFIED_LECH:uvLech,verified:Object.fromEntries(Object.entries(dem).map(([k,v])=>[k,{tong:v,loi:loi[k]||0}])),unverified:uv,hienDien_khongTinhPASS:hd};
 console.log('Phạm vi: năm âm 1924-1983 x tháng 1-12 x giờ chi 0-11 x nam/nữ; ngày=(y+7m+3g)%30+1');
 console.log(JSON.stringify(kq,null,1));if(Object.keys(loi).length)console.log('LỖI MẪU',JSON.stringify(mau));
 if(process.argv[5])FS.writeFileSync(process.argv[5],JSON.stringify({...kq,chiSo}));
