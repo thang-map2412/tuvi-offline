@@ -1,0 +1,7 @@
+BẮT ĐƯỢC | M1 DV.HOA sai cungNhan | VERIFIED_FAIL=1392 | cungPhat:c,cungNhan:h.chi,cungBiXung:xung.denChi -> cungPhat:c,cungNhan:m12(h.chi+1),cungBiXung:xung.denChi
+BẮT ĐƯỢC | M2 DV.VUNG.KY sai cungNhan | VERIFIED_FAIL=706 | cungPhat:c,cungNhan:h.chi,cungBiXung:x} -> cungPhat:c,cungNhan:m12(h.chi+1),cungBiXung:x}
+BẮT ĐƯỢC | M3 sai cungBiXung | VERIFIED_FAIL=696 | cungPhat:c,cungNhan:h.chi,cungBiXung:xung.denChi -> cungPhat:c,cungNhan:h.chi,cungBiXung:m12(h.chi+5)
+BẮT ĐƯỢC | M4 sai cungPhat | VERIFIED_FAIL=696 | cungPhat:c,cungNhan:h.chi,cungBiXung:xung.denChi -> cungPhat:m12(c+1),cungNhan:h.chi,cungBiXung:xung.denChi
+BẮT ĐƯỢC | M5 sai canPhat | VERIFIED_FAIL=696 | canPhat:L.stem(c),cungPhat:c -> canPhat:(L.stem(c)+1)%10,cungPhat:c
+BẮT ĐƯỢC | M6 mất bản ghi Kỵ xung | VERIFIED_FAIL=87 | quanHeCung:xung?[ -> quanHeCung:false?[
+BẮT ĐƯỢC | M7 sai vị trí an Thân | VERIFIED_FAIL=87 | cc("Thân",c,"an Thân") -> cc("Thân",m12(c+1),"an Thân")

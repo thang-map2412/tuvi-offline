@@ -1,0 +1,33 @@
+// Đáp án vị trí sao: trích nguyên từ golden/run.js (bảng chép từ Tân Biên trong tanbien.json); không đọc mã app
+const fs=require('fs'),path=require('path');
+const G=JSON.parse(fs.readFileSync(path.join(__dirname,'tanbien.json'),'utf8'));
+const CHI=G.chi.split(' '),CAN='Giáp Ất Bính Đinh Mậu Kỷ Canh Tân Nhâm Quý'.split(' '),I=s=>{const i=CHI.indexOf(s);if(i<0)throw Error('chi? '+s);return i},m=x=>((x%12)+12)%12,V=s=>s.split(' ').map(I);
+const nhomChi=(z,obj)=>{for(const k in obj)if(k.split(' ').includes(CHI[z]))return obj[k]};
+function dapAn(yr,thg,d,g,nam,duAn){const yc=(yr+6)%10,yz=m(yr+8),n=thg-1,thuan=(yc%2==0)==nam,dir=thuan?1:-1;
+ const menh=m(2+n-g),than=m(2+n+g),cuc=+nhomChi(menh,G.cuc.hang).split(' ')[yc%5];
+ const P=CHI.map(()=>[]),p=(s,c)=>P[m(c)].push(s);
+ const o=G.tuVi[cuc].findIndex(x=>x.split(' ').map(Number).includes(d));
+ const tv=cuc===4&&(d===21||d===24)?I(G.tuVi.duAn.cuc4['ngay'+d]):I(G.tuVi.thuTuO.split(' ')[o]);
+ p('Tử Vi',tv);p('Liêm Trinh',tv+4);p('Thiên Đồng',tv+7);p('Vũ Khúc',tv+8);p('Thái Dương',tv+9);p('Thiên Cơ',tv+11);
+ const phu=m(4-tv);'Thiên Phủ,Thái Âm,Tham Lang,Cự Môn,Thiên Tướng,Thiên Lương,Thất Sát'.split(',').forEach((s,i)=>p(s,phu+i));p('Phá Quân',phu+10);
+ 'Thái Tuế,Thiếu Dương,Tang Môn,Thiếu Âm,Quan Phù,Tử Phù,Tuế Phá,Long Đức,Bạch Hổ,Phúc Đức,Điếu Khách,Trực Phù'.split(',').forEach((s,i)=>p(s,yz+i));
+ const loc=V(G.locTon.v)[yc];p('Lộc Tồn',loc);p('Bác Sỹ',loc);'Lực Sỹ,Thanh Long,Tiểu Hao,Tướng Quân,Tấu Thư,Phi Liêm,Hỷ Thần,Bệnh Phù,Đại Hao,Phục Binh,Quan Phủ'.split(',').forEach((s,i)=>p(s,loc+dir*(i+1)));
+ p('Kình Dương',loc+1);p('Đà La',loc-1);p('Địa Kiếp',11+g);p('Địa Không',11-g);
+ const k=[0,1,2,3][['Thân Tý Thìn','Tỵ Dậu Sửu','Dần Ngọ Tuất','Hợi Mão Mùi'].findIndex(x=>x.split(' ').includes(CHI[yz]))],tc=s=>V(G.theoChi[s].v)[k];
+ let hoa=tc('Hỏa');if(duAn&&k===3)hoa=I('Dậu');p('Hỏa Tinh',hoa+dir*g);p('Linh Tinh',tc('Linh')-dir*g);
+ for(const s of['Đào Hoa','Thiên Mã','Kiếp Sát','Hoa Cái'])p(s,tc(s));
+ const ta=I('Thìn')+n,huu=I('Tuất')-n,xuong=I('Tuất')-g,khuc=I('Thìn')+g;p('Tả Phụ',ta);p('Hữu Bật',huu);p('Văn Xương',xuong);p('Văn Khúc',khuc);
+ p('Long Trì',I('Thìn')+yz);p('Phượng Các',I('Tuất')-yz);p('Giải Thần',I('Tuất')-yz);p('Thiên Khôi',V(G.khoi.v)[yc]);p('Thiên Việt',V(G.viet.v)[yc]);
+ p('Thiên Khốc',I('Ngọ')-yz);p('Thiên Hư',I('Ngọ')+yz);p('Tam Thai',ta+d-1);p('Bát Tọa',huu-(d-1));p('Ân Quang',xuong+(d-1)-1);p('Thiên Quý',khuc-(d-1)+1);
+ p('Thiên Đức',I('Dậu')+yz);p('Nguyệt Đức',I('Tỵ')+yz);p('Thiên Hình',I('Dậu')+n);p('Thiên Diêu',I('Sửu')+n);p('Thiên Y',I('Sửu')+n);
+ const loan=I('Mão')-yz;p('Hồng Loan',loan);p('Thiên Hỷ',loan+6);p('Quốc Ấn',loc+8);p('Đường Phù',loc-7);
+ p('Thiên Giải',I('Thân')+n);p('Địa Giải',I('Mùi')+n);p('Thai Phụ',I('Ngọ')+g);p('Phong Cáo',I('Dần')+g);p('Thiên Tài',menh+yz);p('Thiên Thọ',than+yz);
+ p('Thiên Thương',menh+5);p('Thiên Sứ',menh+7);p('Thiên La',I('Thìn'));p('Địa Võng',I('Tuất'));
+ p('Thiên Quan',V(G.thienQuan.v)[yc]);p('Thiên Phúc',V(G.thienPhuc.v)[yc]);const[co,qua]=V(nhomChi(yz,G.coQua.v));p('Cô Thần',co);p('Quả Tú',qua);
+ p('Phá Toái',I(nhomChi(yz,G.phaToai.v)));p('Lưu Hà',V(G.luuHa.v)[yc]);p('Thiên Trù',V(G.thienTru.v)[yc]);p('Văn Tinh',V(G.vanTinh.v)[yc]);
+ p('Đẩu Quân',yz-n+g);p('Thiên Không',yz+1);
+ V(G.tuan.v[m(yz-yc)===0?0:(12-m(yz-yc))/2]).forEach(c=>p('Tuần',c));V(G.triet.v[yc%5]).forEach(c=>p('Triệt',c));
+ const hs=G.tuHoa.v[yc].split(',');if(duAn&&yc===7)hs[1]='Thái Dương';
+ hs.forEach((s,i)=>{const c=P.findIndex(a=>a.includes(s));p('Hóa '+['Lộc','Quyền','Khoa','Kỵ'][i]+' ('+s+')',c)});
+ const ts=G.trangSinh.ten.split(','),bd=I(G.trangSinh.cung[cuc]);return{P,menh,than,cuc,ts:CHI.map((_,c)=>ts[m(dir*(c-bd))])}}
+module.exports={dapAn,G};

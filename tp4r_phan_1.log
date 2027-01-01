@@ -1,0 +1,207 @@
+Phạm vi: năm âm 1924-1983 x tháng 1-12 x giờ chi 0-11 x nam/nữ; ngày=(y+7m+3g)%30+1
+{
+ "dauVao": "TuVi_v2_27.html",
+ "phanVung": 1,
+ "soPhanVung": 2,
+ "soLa": 8640,
+ "viTriMenh": 12,
+ "viTriThan": 12,
+ "VERIFIED_PASS": 6841936,
+ "VERIFIED_FAIL": 0,
+ "UNVERIFIED": 4344805,
+ "verified": {
+  "Mệnh, Thân (tr.6-7)": {
+   "tong": 8640,
+   "loi": 0
+  },
+  "Kỵ xung: đủ một bản ghi DV.HOA mỗi đại vận đến 80 tuổi": {
+   "tong": 8640,
+   "loi": 0
+  },
+  "Kỵ xung: không có loại bản ghi lạ": {
+   "tong": 8640,
+   "loi": 0
+  },
+  "Kỵ xung DV.HOA: cungPhat là cung đại vận (tr.20)": {
+   "tong": 69120,
+   "loi": 0
+  },
+  "Kỵ xung DV.HOA: cungBiXung đối cung cungNhan (tr.19-20)": {
+   "tong": 69120,
+   "loi": 0
+  },
+  "Kỵ xung DV.VUNG.KY: cungPhat là cung đại vận (tr.20)": {
+   "tong": 37364,
+   "loi": 0
+  },
+  "Kỵ xung DV.VUNG.KY: cungBiXung đối cung cungNhan (tr.19-20)": {
+   "tong": 37364,
+   "loi": 0
+  },
+  "tính: quanHe": {
+   "tong": 103680,
+   "loi": 0
+  },
+  "tính: tuChinh 4 cung khác nhau": {
+   "tong": 103680,
+   "loi": 0
+  },
+  "bảng 12 cung theo tên": {
+   "tong": 103680,
+   "loi": 0
+  },
+  "lớp dữ liệu duLieuCung": {
+   "tong": 103680,
+   "loi": 0
+  },
+  "lớp dữ liệu gocNhin": {
+   "tong": 103680,
+   "loi": 0
+  },
+  "lớp dữ liệu phanTichCung": {
+   "tong": 103680,
+   "loi": 0
+  },
+  "chữ canCu: đủ 4 cung": {
+   "tong": 103680,
+   "loi": 0
+  },
+  "chữ canCu: tên và vị trí": {
+   "tong": 414720,
+   "loi": 0
+  },
+  "bài cung: có câu đối cung": {
+   "tong": 103680,
+   "loi": 0
+  },
+  "bài cung: vai trò với Mệnh": {
+   "tong": 95040,
+   "loi": 0
+  },
+  "bài cung: chiếu về Thân": {
+   "tong": 95040,
+   "loi": 0
+  },
+  "căn cứ 12 cung: tọa thủ": {
+   "tong": 1852773,
+   "loi": 0
+  },
+  "căn cứ 12 cung: xung chiếu": {
+   "tong": 539892,
+   "loi": 0
+  },
+  "căn cứ 12 cung: tam hợp": {
+   "tong": 1063047,
+   "loi": 0
+  },
+  "nhị hợp (tr.20)": {
+   "tong": 838080,
+   "loi": 0
+  },
+  "an Thân: đúng cung Thân (tr.6-7)": {
+   "tong": 8640,
+   "loi": 0
+  },
+  "căn cứ 12 cung: mượn": {
+   "tong": 110042,
+   "loi": 0
+  },
+  "căn cứ Mục I: tam hợp": {
+   "tong": 21572,
+   "loi": 0
+  },
+  "căn cứ Mục I: tọa thủ": {
+   "tong": 45210,
+   "loi": 0
+  },
+  "căn cứ Mục I: xung chiếu": {
+   "tong": 9398,
+   "loi": 0
+  },
+  "chữ Mục I: tam phương": {
+   "tong": 51840,
+   "loi": 0
+  },
+  "căn cứ lĩnh vực: tọa thủ": {
+   "tong": 605250,
+   "loi": 0
+  },
+  "căn cứ lĩnh vực: tam hợp": {
+   "tong": 7094,
+   "loi": 0
+  },
+  "căn cứ lĩnh vực: xung chiếu": {
+   "tong": 3518,
+   "loi": 0
+  },
+  "căn cứ Mục I: mượn": {
+   "tong": 6732,
+   "loi": 0
+  },
+  "căn cứ lĩnh vực: mượn": {
+   "tong": 5720,
+   "loi": 0
+  }
+ },
+ "unverified": {
+  "Kỵ xung: việc chọn bản ghi DV.VUNG.KY vào lời luận": {
+   "soMuc": 37364,
+   "daSo": 0,
+   "khop": 0
+  },
+  "Kỵ xung DV.HOA: canPhat theo Ngũ Hổ độn (quy ước, không thấy trong sách)": {
+   "soMuc": 69120,
+   "daSo": 69120,
+   "khop": 69120
+  },
+  "Kỵ xung DV.HOA: cungNhan theo Tứ Hóa can cung đại vận (quy ước, không thấy trong sách)": {
+   "soMuc": 69120,
+   "daSo": 69120,
+   "khop": 69120
+  },
+  "Kỵ xung DV.VUNG.KY: canPhat theo Ngũ Hổ độn (quy ước, không thấy trong sách)": {
+   "soMuc": 37364,
+   "daSo": 37364,
+   "khop": 37364
+  },
+  "Kỵ xung DV.VUNG.KY: cungNhan theo Tứ Hóa can cung đại vận (quy ước, không thấy trong sách)": {
+   "soMuc": 37364,
+   "daSo": 37364,
+   "khop": 37364
+  },
+  "nội bộ: chữ canCu đủ chính tinh của lá": {
+   "soMuc": 414720,
+   "daSo": 414720,
+   "khop": 414720
+  },
+  "nội bộ: sao \"chiếu về\" theo vị trí sao của lá": {
+   "soMuc": 845015,
+   "daSo": 845015,
+   "khop": 845015
+  },
+  "vị trí: phi hóa đến": {
+   "soMuc": 189988,
+   "daSo": 0,
+   "khop": 0
+  },
+  "vị trí: cung liên quan": {
+   "soMuc": 2468006,
+   "daSo": 0,
+   "khop": 0
+  },
+  "vị trí: cung đại vận": {
+   "soMuc": 159372,
+   "daSo": 0,
+   "khop": 0
+  },
+  "vị trí: tự hóa": {
+   "soMuc": 17372,
+   "daSo": 0,
+   "khop": 0
+  }
+ },
+ "hienDien_khongTinhPASS": {
+  "co": 7943066,
+  "khong": 0
+ }
+}

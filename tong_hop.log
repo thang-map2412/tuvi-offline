@@ -1,0 +1,52 @@
+Lá mỗi phần: 8640 + 8640 | không trùng, phủ 0..17279: true
+{ VERIFIED_PASS: 13684772, VERIFIED_FAIL: 0, UNVERIFIED: 8691056 }
+
+VERIFIED (tổng | lỗi)
+  Mệnh, Thân (tr.6-7): 17280 | 0
+  Kỵ xung: đủ một bản ghi DV.HOA mỗi đại vận đến 80 tuổi: 17280 | 0
+  Kỵ xung: không có loại bản ghi lạ: 17280 | 0
+  Kỵ xung DV.HOA: cungPhat là cung đại vận (tr.20): 138240 | 0
+  Kỵ xung DV.HOA: cungBiXung đối cung cungNhan (tr.19-20): 138240 | 0
+  Kỵ xung DV.VUNG.KY: cungPhat là cung đại vận (tr.20): 75178 | 0
+  Kỵ xung DV.VUNG.KY: cungBiXung đối cung cungNhan (tr.19-20): 75178 | 0
+  tính: quanHe: 207360 | 0
+  tính: tuChinh 4 cung khác nhau: 207360 | 0
+  bảng 12 cung theo tên: 207360 | 0
+  lớp dữ liệu duLieuCung: 207360 | 0
+  lớp dữ liệu gocNhin: 207360 | 0
+  lớp dữ liệu phanTichCung: 207360 | 0
+  chữ canCu: đủ 4 cung: 207360 | 0
+  chữ canCu: tên và vị trí: 829440 | 0
+  bài cung: có câu đối cung: 207360 | 0
+  bài cung: vai trò với Mệnh: 190080 | 0
+  bài cung: chiếu về Thân: 190080 | 0
+  căn cứ 12 cung: tọa thủ: 3705546 | 0
+  căn cứ 12 cung: xung chiếu: 1079784 | 0
+  căn cứ 12 cung: tam hợp: 2126094 | 0
+  nhị hợp (tr.20): 1676160 | 0
+  an Thân: đúng cung Thân (tr.6-7): 17280 | 0
+  căn cứ 12 cung: mượn: 220084 | 0
+  căn cứ Mục I: tam hợp: 43144 | 0
+  căn cứ Mục I: tọa thủ: 90420 | 0
+  căn cứ Mục I: xung chiếu: 18796 | 0
+  chữ Mục I: tam phương: 103680 | 0
+  căn cứ lĩnh vực: tọa thủ: 1210500 | 0
+  căn cứ lĩnh vực: tam hợp: 14188 | 0
+  căn cứ lĩnh vực: xung chiếu: 7036 | 0
+  căn cứ Mục I: mượn: 13464 | 0
+  căn cứ lĩnh vực: mượn: 11440 | 0
+
+UNVERIFIED (số mục | đã đối chiếu | khớp) — không cộng vào PASS
+  Kỵ xung: việc chọn bản ghi DV.VUNG.KY vào lời luận: 75178 | 0 | 0
+  Kỵ xung DV.HOA: canPhat theo Ngũ Hổ độn (quy ước, không thấy trong sách): 138240 | 138240 | 138240
+  Kỵ xung DV.HOA: cungNhan theo Tứ Hóa can cung đại vận (quy ước, không thấy trong sách): 138240 | 138240 | 138240
+  Kỵ xung DV.VUNG.KY: canPhat theo Ngũ Hổ độn (quy ước, không thấy trong sách): 75178 | 75178 | 75178
+  Kỵ xung DV.VUNG.KY: cungNhan theo Tứ Hóa can cung đại vận (quy ước, không thấy trong sách): 75178 | 75178 | 75178
+  nội bộ: chữ canCu đủ chính tinh của lá: 829440 | 829440 | 829440
+  nội bộ: sao "chiếu về" theo vị trí sao của lá: 1690238 | 1690238 | 1690238
+  vị trí: phi hóa đến: 379976 | 0 | 0
+  vị trí: cung liên quan: 4936012 | 0 | 0
+  vị trí: cung đại vận: 318632 | 0 | 0
+  vị trí: tự hóa: 34744 | 0 | 0
+
+Hiện diện sao ở ô ghi (không phải bằng chứng vị trí đúng, không tính PASS): 15886020 có, 0 không
