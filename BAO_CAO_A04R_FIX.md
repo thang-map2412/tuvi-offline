@@ -1,6 +1,6 @@
-# A04R-FIX (01/01/2027): mã đã sửa, CHƯA TÁI CHẠY. Không đề nghị nghiệm thu.
+# A04R-FIX (02/01/2027): đã tái chạy đầy đủ; chờ ChatGPT nghiệm thu
 
-**Thiếu tệp:** `load.js`, `oracle.js` (và mọi tệp oracle.js đọc, theo PROJECT_STATE có thể gồm tanbien.json). Không có chúng thì không chạy được 17.280 lá và M1-M7. Tôi không dựng lại oracle.js: đáp án mới viết sau khi đọc mã app sẽ không còn là đáp án cũ.
+17.280 lá (hai phân vùng) và mutation đã chạy bằng mã đã sửa, với load.js, oracle.js, tanbien.json được cung cấp.
 
 ## Đã sửa
 1. `VERIFIED_FAIL` chỉ gồm phép verified. Bỏ `+uvLech`.
@@ -11,31 +11,34 @@
 6. `gop.js` (mới, vì không nhận được tong_hop.js): gộp, kiểm phủ 0..17279, không trùng.
 
 ## Số liệu
-|Nhóm|Trước (PROJECT_STATE v2.38, không chạy lại)|Sau sửa|
+|Nhóm|Trước (mã cũ)|Sau (chạy lại)|
 |--|--|--|
-|VERIFIED_PASS|13.684.772|CHƯA CHẠY|
-|VERIFIED_FAIL|0|CHƯA CHẠY|
-|UNVERIFIED|8.691.056|CHƯA CHẠY|
-|COMPARED / MATCH / MISMATCH / NOT_COMPARED|không báo|CHƯA CHẠY|
+|VERIFIED_PASS|13.684.772|13.684.772|
+|VERIFIED_FAIL|0|0|
+|UNVERIFIED|8.691.056|8.691.056|
+|UNVERIFIED_COMPARED|không báo|2.946.514|
+|UNVERIFIED_MATCH|không báo|2.946.514|
+|UNVERIFIED_MISMATCH|không báo|0|
+|UNVERIFIED_NOT_COMPARED|không báo|5.744.542|
 
-## Mutation
-|Mã|Trường bị đổi|Phép phải bắt|Nhóm|Kết quả|
+Phủ index 0..17279, không thiếu, không trùng (gop.js). Từng phép verified, số mục/đã so/khớp của từng nhóm unverified và danh sách chỉ số lá giống hệt phan_0.json, phan_1.json cũ. Số liệu chính không đổi vì dữ liệu này không có mục lệch hay mục thiếu chi/quanHe. Hiện diện sao không tính PASS.
+
+## Mutation (mẫu 87 lá, bước 200; so với bản gốc từng phép)
+|Mã|Trường bị đổi|Phép bắt được|Số lỗi|Kết quả|
 |--|--|--|--|--|
-|M1|DV.HOA cungNhan|DV.HOA cungBiXung đối cung cungNhan|VERIFIED|CHƯA CHẠY|
-|M2|DV.VUNG.KY cungNhan|DV.VUNG.KY, cùng phép|VERIFIED|CHƯA CHẠY|
-|M3|DV.HOA cungBiXung|như M1|VERIFIED|CHƯA CHẠY|
-|M4|DV.HOA cungPhat|cungPhat là cung đại vận|VERIFIED|CHƯA CHẠY|
-|M5, M5b|canPhat|không có; dự kiến UNVERIFIED_MISMATCH|UNVERIFIED|CHƯA CHẠY|
-|M6|mất quanHeCung|đủ bản ghi DV.HOA|VERIFIED|CHƯA CHẠY|
-|M7|vị trí an Thân|an Thân đúng cung Thân|VERIFIED|CHƯA CHẠY|
+|M1|DV.HOA cungNhan|DV.HOA cungBiXung đối cung cungNhan|696|VERIFIED_FAIL|
+|M2|DV.VUNG.KY cungNhan|DV.VUNG.KY, cùng phép|353|VERIFIED_FAIL|
+|M3|DV.HOA cungBiXung|DV.HOA cungBiXung đối cung|696|VERIFIED_FAIL|
+|M4|DV.HOA cungPhat|cungPhat là cung đại vận|696|VERIFIED_FAIL|
+|M5|DV.HOA canPhat|chỉ phép canPhat (quy ước)|696|UNVERIFIED_MISMATCH|
+|M5b|DV.VUNG.KY canPhat|chỉ phép canPhat (quy ước)|353|UNVERIFIED_MISMATCH|
+|M6|mất quanHeCung|đủ bản ghi DV.HOA|87|VERIFIED_FAIL|
+|M7|vị trí an Thân|an Thân đúng cung Thân|87|VERIFIED_FAIL|
 
-Câu "7/7 bị bắt" ở v2.38 không được hiểu là 7 phép VERIFIED bắt: M5 khi đó được tính vào VERIFIED_FAIL do lỗi cộng gộp.
+M1, M2 còn làm lệch phép unverified cungNhan (696, 353). Tổng: M1-M4, M6, M7 được phép VERIFIED bắt; M5, M5b KHÔNG được phép VERIFIED nào bắt. Câu "7/7" cũ phải đọc là 6 VERIFIED + 1 UNVERIFIED.
 
-## Đã thực sự chạy (thu.log)
-- `node --check tp4.js`: đạt.
-- `node tu_thu.js`: đạt; chỉ thử logic phân loại và gộp bằng số giả, không kiểm lá số.
-- `node tp4.js`: dừng ở thiếu load.js. `node dot_bien.js`: dừng, mã thoát 2.
-- Đếm trong HTML: cả 5 chuỗi đột biến đều tìm thấy (canPhat 2 lần, còn lại 1 lần).
+## Đã chạy
+tu_thu.js (số giả, thử logic), tp4.js phân vùng 0 và 1, gop.js, dot_bien.js. Không chạy lại A-04, không sửa HTML.
 
 ## Chạy lại
 Node 22. Cùng một thư mục: các tệp bàn giao, TuVi_v2_27.html, load.js, oracle.js và dữ liệu của oracle.
