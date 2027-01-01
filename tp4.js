@@ -1,4 +1,4 @@
-// node tp3.js [file.html] [bước]  — kiểm tam phương tứ chính. Đáp án: bộ tam hợp/cặp đối (Tân Biên tr.18-20) + bảng tên cung MASTER A-03
+// node tp4.js file.html [số phân vùng] [phân vùng] [ra.json]  — kiểm tam phương tứ chính. Đáp án: bộ tam hợp/cặp đối (Tân Biên tr.18-20) + bảng tên cung MASTER A-03
 const c=require('./load.js'),{CUNG,CHI}=c,STEP=+(process.argv[3]||1);
 const O_=require('./oracle.js'),FS=require('fs');const id=n=>CHI.indexOf(n),TAM=['Dần Ngọ Tuất','Thân Tý Thìn','Tỵ Dậu Sửu','Hợi Mão Mùi'].map(s=>s.split(' ').map(id)),DOI=['Tý Ngọ','Sửu Mùi','Dần Thân','Mão Dậu','Thìn Tuất','Tỵ Hợi'].map(s=>s.split(' ').map(id));
 const T=k=>TAM.find(g=>g.includes(k)).filter(x=>x!==k),X=k=>DOI.find(g=>g.includes(k)).find(x=>x!==k),TC=k=>[k,X(k),...T(k)],ke=(a,b)=>[1,11].includes((a-b+12)%12);
@@ -10,7 +10,7 @@ const co=(L,k,s)=>[...L.P[k].main,...L.P[k].phu,...L.P[k].luu].some(x=>x===s||go
 const menhSet=new Set,thanSet=new Set;let la=0;
 function banGhi(L,nhom,recs,baseMacDinh){for(const r of recs){const b=r.cung&&CUNG.includes(r.cung)?(L.menh+CUNG.indexOf(r.cung))%12:baseMacDinh;
  for(const h of r.quanHeCung||[])UV('quanHeCung khác trong bản ghi: '+h.loai,null);
- for(const e of r.canCu||[]){const q=e.quanHe,k=e.chi;if(typeof k!=='number'||!q){dem['ngoài: thiếu chi/quanHe']=(dem['ngoài: thiếu chi/quanHe']||0)+1;continue}
+ for(const e of r.canCu||[]){const q=e.quanHe,k=e.chi;if(typeof k!=='number'||!q){UV('ngoài: thiếu chi/quanHe',null);continue}
   if(q==='an Thân'){ck('an Thân: đúng cung Thân (tr.6-7)',k===L.thanSach,[r.id,CHI[k],CHI[L.thanSach]]);continue}
   const coSao=[...L.P[k].main,...L.P[k].phu,...L.P[k].luu].some(x=>x===e.sao||x.replace(/ \(.*\)$/,'')===e.sao||x.startsWith(e.sao+' ('));hd[coSao?'co':'khong']++;
   if(q==='nhị hợp'&&b!==undefined){const NH=['Tý Sửu','Dần Hợi','Mão Tuất','Thìn Dậu','Tỵ Thân','Ngọ Mùi'];ck('nhị hợp (tr.20)',NH.some(p=>{const[u,v]=p.split(' ').map(id);return(u===b&&v===k)||(v===b&&u===k)}),[r.id,CHI[b],CHI[k]]);continue}if(b===undefined){UV('vị trí: '+q,null);continue}
@@ -63,11 +63,9 @@ for(let y=1924;y<1984;y++)for(let m=1;m<=12;m++)for(let g=0;g<12;g++)for(const n
  for(const x of all.matchAll(/Căn cứ: (.+?) tại (\S+?): .*?\. Xung chiếu (.+?): .*?\. Tam hợp: (.+?) \(.*?\); (.+?) \(.*?\)\. Giáp/g)){const b=id(x[2]);ck('chữ Mục I: tam phương',b>=0&&x[1]===ten(b)&&x[3]===ten(X(b))&&so([x[4],x[5]])===so(T(b).map(ten)),x[0].slice(0,80))}
  const g3=[];c.vietLinhVuc(L,g3);banGhi(L,'căn cứ lĩnh vực',g3);
 }
-const tong=Object.values(dem).reduce((p,v)=>p+v,0),saiV=Object.entries(loi).filter(([k])=>k in dem).reduce((p,[,v])=>p+v,0);
-const uvTong=Object.values(uv).reduce((p,v)=>p+v.soMuc,0),uvDaSo=Object.values(uv).reduce((p,v)=>p+v.daSo,0),uvKhop=Object.values(uv).reduce((p,v)=>p+v.khop,0),uvLech=uvDaSo-uvKhop;
 const kq={dauVao:process.argv[2],phanVung:+(process.argv[4]||0),soPhanVung:STEP,soLa:la,viTriMenh:menhSet.size,viTriThan:thanSet.size,
- VERIFIED_PASS:tong-saiV,VERIFIED_FAIL:saiV,UNVERIFIED:uvTong,UNVERIFIED_DA_SO:uvDaSo,UNVERIFIED_KHOP:uvKhop,UNVERIFIED_LECH:uvLech,verified:Object.fromEntries(Object.entries(dem).map(([k,v])=>[k,{tong:v,loi:loi[k]||0}])),unverified:uv,hienDien_khongTinhPASS:hd};
+ ...require('./phan_loai.js').tongHop(dem,loi,uv),hienDien_khongTinhPASS:hd};
 console.log('Phạm vi: năm âm 1924-1983 x tháng 1-12 x giờ chi 0-11 x nam/nữ; ngày=(y+7m+3g)%30+1');
-console.log(JSON.stringify(kq,null,1));if(Object.keys(loi).length)console.log('LỖI MẪU',JSON.stringify(mau));
+console.log(JSON.stringify(kq,null,1));for(const[ten,trong]of[['VERIFIED_FAIL MẪU',dem],['UNVERIFIED_MISMATCH MẪU',uv]]){const m=Object.fromEntries(Object.entries(mau).filter(([k])=>k in trong));if(Object.keys(m).length)console.log(ten,JSON.stringify(m))}
 if(process.argv[5])FS.writeFileSync(process.argv[5],JSON.stringify({...kq,chiSo}));
 if(kq.VERIFIED_FAIL)process.exitCode=1;

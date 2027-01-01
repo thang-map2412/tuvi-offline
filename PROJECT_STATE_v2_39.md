@@ -1,41 +1,10 @@
-# PROJECT_STATE v2.39: sửa phân loại A-04R, chuẩn bị tái chạy (01/01/2027)
-
-## Đọc trước
-- HTML hiện hành: `TuVi_v2_27.html`, giữ nguyên, không đổi version.
-- A-04R vẫn **CHẤP NHẬN CÓ ĐIỀU KIỆN**; chưa nghiệm thu toàn bộ Chặng 2.
-- ChatGPT là bên duy nhất quản lý GitHub. Claude A/B/C không truy cập GitHub.
-- Bản v2.39 này cập nhật hồ sơ sau khi rà soát phát hiện lỗi phân loại số liệu trong `tp4.js`.
-
-## Sửa đổi đã ghi lên GitHub
-1. `tp4.js`: `VERIFIED_FAIL` nay chỉ bằng số lỗi trong nhóm phép kiểm VERIFIED; `UNVERIFIED` giữ toàn bộ số mục chưa có căn cứ xác minh. Bổ sung `UNVERIFIED_DA_SO`, `UNVERIFIED_KHOP`, `UNVERIFIED_LECH`.
-2. `tong_hop.js`: cộng và hiển thị đủ ba chỉ số UNVERIFIED mới.
-3. `dot_bien.sh`: mặc định các mutation phải làm tăng `VERIFIED_FAIL`; riêng M5 sai `canPhat` phải được đánh giá bằng `UNVERIFIED_LECH`, không được tính là VERIFIED mutation.
-4. `BAO_CAO_A04R.md`: bổ sung đính chính phương pháp và trạng thái cần tái chạy.
-
-## Trạng thái kiểm thử sau sửa
-- **Chưa chạy lại** hai phân vùng 8.640 + 8.640 trên mã đã sửa.
-- **Chưa chạy lại** M1–M7 trên mã đã sửa. Log cũ không còn đủ giá trị chứng minh sau khi thay đổi phân loại; cần tạo log mới.
-- Kỳ vọng khi chạy lại: M1–M4, M6–M7 tăng `VERIFIED_FAIL`; M5 tăng `UNVERIFIED_LECH`. Nếu không đúng, phải điều tra mutation hoặc bộ kiểm.
-- Chưa có người thứ hai kiểm tra độc lập đáp án số bản ghi đại vận.
-- Gói `a4r_v2_38.zip` chưa tìm thấy tại đường dẫn root đã kiểm tra (GitHub trả 404). Không coi là đã bàn giao đủ gói tái lập.
-
-## Lệnh tái chạy
-```sh
-node tp4.js TuVi_v2_27.html 2 0 phan_0.json > tp4r_phan_0.log
-node tp4.js TuVi_v2_27.html 2 1 phan_1.json > tp4r_phan_1.log
-node tong_hop.js phan_0.json phan_1.json
-sh dot_bien.sh
-```
-Lưu cả hai log phân vùng, hai JSON, log tổng hợp và log đột biến. Xác nhận đủ 17.280 chỉ số, không trùng, phủ 0..17.279. Không tự ghi số liệu kỳ vọng thành kết quả thực chạy.
-
-## Kết luận hiện tại
-- A-04R: **CHẤP NHẬN CÓ ĐIỀU KIỆN**, chờ tái chạy sau sửa.
-- HTML: giữ `TuVi_v2_27.html`.
-- PROJECT_STATE: v2.39.
-- Chặng 2 Golden Test: chưa nghiệm thu hoàn tất.
+# PROJECT_STATE v2.39: A04R-FIX, chờ tệp để tái chạy (01/01/2027)
+- HTML không đổi: TuVi_v2_27.html, SHA-256 0a59ba7b829f01e7c45c83704f69067eff848dce6b309fc6c0c6e31f187d694d.
+- Đã sửa phân loại trong tp4.js, thêm phan_loai.js, gop.js, dot_bien.js, tu_thu.js. Chi tiết: BAO_CAO_A04R_FIX.md.
+- 17.280 lá và M1-M7: CHƯA CHẠY (thiếu load.js, oracle.js). Số liệu mục 31 tính bằng mã cũ, không dùng để nghiệm thu A04R.
+- A04R: CHƯA nghiệm thu. Tiếp theo: nhận load.js, oracle.js, dữ liệu oracle; chạy 5 lệnh trong báo cáo.
 
 ---
-
 # PROJECT_STATE v2.38: hoàn tất bộ kiểm tp4 (MASTER A-04R)
 
 ## Đọc trước (trạng thái hiện tại)

@@ -1,0 +1,5 @@
+cú pháp tp4.js: ĐẠT
+TỰ THỬ PHÂN LOẠI: ĐẠT (số giả)
+Error: Cannot find module './load.js'
+Thiếu load.js: KHÔNG chạy mutation
+mã thoát dot_bien: 2
