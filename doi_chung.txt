@@ -1,0 +1,6 @@
+A lẫn hệ chỉ số (LV) | co(m12(k),[s]).length -> co(m12(k-menh),[s]).length | {"la":432,"viTriMenh":12,"viTriGoi":30,"viTriGoiDaChay":30,"phepKiem":68112,"loi":3180}
+B độ lệch 10 vào hoi tuyệt đối | hoi(H4,["Thiên Mã"]) -> hoi(10,["Thiên Mã"]) | {"la":432,"viTriMenh":12,"viTriGoi":30,"viTriGoiDaChay":30,"phepKiem":68112,"loi":576}
+C độ lệch 8 thay Ta | hoi(Ta,["Hóa Kỵ"]) -> hoi(8,["Hóa Kỵ"]) | {"la":432,"viTriMenh":12,"viTriGoi":30,"viTriGoiDaChay":30,"phepKiem":68112,"loi":598}
+D sai ô tam hợp (LV) | [r,r+6,r+4,r+8].some -> [r,r+6,r+4,r+7].some | {"la":432,"viTriMenh":12,"viTriGoi":30,"viTriGoiDaChay":30,"phepKiem":68112,"loi":1456}
+E bỏ một cung (CS) | tu(k).some(x=>co(x,n)) -> tu(k).slice(0,3).some(x=>co(x,n)) | {"la":432,"viTriMenh":12,"viTriGoi":30,"viTriGoiDaChay":30,"phepKiem":68256,"loi":2531}
+F bỏ một cung (truc) | truc=r=>[r,r+6,r+4,r+8] -> truc=r=>[r,r+6,r+4] | {"la":432,"viTriMenh":12,"viTriGoi":30,"viTriGoiDaChay":30,"phepKiem":68112,"loi":576}

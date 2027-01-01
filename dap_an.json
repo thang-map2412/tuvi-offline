@@ -1,0 +1,133 @@
+{
+ "nguon": "Tân Biên tr.18-20 (tam hợp, xung chiếu); thứ tự cung theo MASTER A-03; cung dự định của lời gọi theo câu luận",
+ "tu_chinh": {
+  "Tý": {
+   "bản cung": "Tý",
+   "xung chiếu": "Ngọ",
+   "tam hợp": [
+    "Thân",
+    "Thìn"
+   ]
+  },
+  "Sửu": {
+   "bản cung": "Sửu",
+   "xung chiếu": "Mùi",
+   "tam hợp": [
+    "Tỵ",
+    "Dậu"
+   ]
+  },
+  "Dần": {
+   "bản cung": "Dần",
+   "xung chiếu": "Thân",
+   "tam hợp": [
+    "Ngọ",
+    "Tuất"
+   ]
+  },
+  "Mão": {
+   "bản cung": "Mão",
+   "xung chiếu": "Dậu",
+   "tam hợp": [
+    "Hợi",
+    "Mùi"
+   ]
+  },
+  "Thìn": {
+   "bản cung": "Thìn",
+   "xung chiếu": "Tuất",
+   "tam hợp": [
+    "Thân",
+    "Tý"
+   ]
+  },
+  "Tỵ": {
+   "bản cung": "Tỵ",
+   "xung chiếu": "Hợi",
+   "tam hợp": [
+    "Dậu",
+    "Sửu"
+   ]
+  },
+  "Ngọ": {
+   "bản cung": "Ngọ",
+   "xung chiếu": "Tý",
+   "tam hợp": [
+    "Dần",
+    "Tuất"
+   ]
+  },
+  "Mùi": {
+   "bản cung": "Mùi",
+   "xung chiếu": "Sửu",
+   "tam hợp": [
+    "Hợi",
+    "Mão"
+   ]
+  },
+  "Thân": {
+   "bản cung": "Thân",
+   "xung chiếu": "Dần",
+   "tam hợp": [
+    "Tý",
+    "Thìn"
+   ]
+  },
+  "Dậu": {
+   "bản cung": "Dậu",
+   "xung chiếu": "Mão",
+   "tam hợp": [
+    "Tỵ",
+    "Sửu"
+   ]
+  },
+  "Tuất": {
+   "bản cung": "Tuất",
+   "xung chiếu": "Thìn",
+   "tam hợp": [
+    "Dần",
+    "Ngọ"
+   ]
+  },
+  "Hợi": {
+   "bản cung": "Hợi",
+   "xung chiếu": "Tỵ",
+   "tam hợp": [
+    "Mão",
+    "Mùi"
+   ]
+  }
+ },
+ "loi_goi_hoi": [
+  "Mệnh",
+  "Mệnh",
+  "Mệnh",
+  "Mệnh",
+  "Mệnh",
+  "Tài Bạch",
+  "Tài Bạch",
+  "Tài Bạch",
+  "Mệnh",
+  "Thân",
+  "Tài Bạch",
+  "Điền Trạch",
+  "Điền Trạch",
+  "Tài Bạch",
+  "Phu Thê",
+  "Phu Thê",
+  "Phu Thê",
+  "Phu Thê",
+  "Phu Thê",
+  "Phu Thê",
+  "Phu Thê",
+  "Phu Thê",
+  "Phu Thê",
+  "Mệnh",
+  "Phu Thê",
+  "Phu Thê",
+  "Phu Thê",
+  "Phu Thê",
+  "Phu Thê",
+  "Mệnh"
+ ]
+}

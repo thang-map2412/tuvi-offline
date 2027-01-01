@@ -1,0 +1,47 @@
+{"la":17280,"viTriMenh":12,"viTriGoi":30,"viTriGoiDaChay":30,"phepKiem":2084256,"loi":0}
+  Mệnh, Thân theo sách tr.6-7: 17280/17280 
+  lời gọi: có cung dự định: 512640/512640 
+  vietLinhVuc: cung gốc đúng ý: 34560/34560 
+  vietLinhVuc: kết quả đúng 4 cung: 34560/34560 
+  không trùng sao: 512640/512640 
+  vietChuyenSau: cung gốc đúng ý: 478080/478080 
+  vietChuyenSau: kết quả đúng 4 cung: 478080/478080 
+  một sao, LV: 5184/5184 
+  một sao, CS: 5184/5184 
+  một sao, truc: 5184/5184 
+  vắng sao, LV: 144/144 
+  vắng sao, CS: 144/144 
+  nhiều sao, LV: 144/144 
+  nhiều sao, CS: 144/144 
+  nhiều sao, truc (giữ mỗi lần xuất hiện): 144/144 
+  chính tinh, CS: 144/144 
+  #1 vietLinhVuc hoi(0) → Mệnh; 17280 lần; [Văn Xương,Văn Khúc,Thiên Khôi,Thiên Việt,Hóa Khoa]
+  #2 vietLinhVuc hoi(0) → Mệnh; 17280 lần; [Tả Phụ,Hữu Bật,Thiên Khôi,Thiên Việt]
+  #3 vietChuyenSau hoi(menh) → Mệnh; 17280 lần; [Thiên Khôi,Thiên Việt]
+  #4 vietChuyenSau hoi(menh) → Mệnh; 17280 lần; [Hóa Kỵ]
+  #5 vietChuyenSau hoi(menh) → Mệnh; 17280 lần; [Địa Không,Địa Kiếp]
+  #6 vietChuyenSau hoi(Ta) → Tài Bạch; 17280 lần; [Hóa Kỵ]
+  #7 vietChuyenSau hoi(Ta) → Tài Bạch; 17280 lần; [Địa Không,Địa Kiếp]
+  #8 vietChuyenSau hoi(Ta) → Tài Bạch; 17280 lần; [Tả Phụ,Hữu Bật]
+  #9 vietChuyenSau hoi(menh) → Mệnh; 17280 lần; [Thiên Mã]
+  #10 vietChuyenSau hoi(than) → Thân; 11520 lần; [Thiên Mã]
+  #11 vietChuyenSau hoi(Ta) → Tài Bạch; 17280 lần; [Thiên Lương,Thiên Phúc,Thiên Đức,Nguyệt Đức,Giải Thần,Hóa Khoa]
+  #12 vietChuyenSau hoi(D) → Điền Trạch; 17280 lần; [Hóa Khoa]
+  #13 vietChuyenSau hoi(D) → Điền Trạch; 17280 lần; [Địa Không,Địa Kiếp]
+  #14 vietChuyenSau hoi(Ta) → Tài Bạch; 17280 lần; [Tả Phụ,Hữu Bật,Thiên Khôi,Thiên Việt]
+  #15 vietChuyenSau hoi(H4) → Phu Thê; 17280 lần; [Đào Hoa,Hồng Loan,Thiên Hỷ,Văn Xương,Văn Khúc,Thiên Diêu]
+  #16 vietChuyenSau hoi(H4) → Phu Thê; 17280 lần; [Cô Thần,Quả Tú,Thiên Không,Kiếp Sát,Thiên Hình]
+  #17 vietChuyenSau hoi(H4) → Phu Thê; 17280 lần; [Địa Không,Địa Kiếp,Đại Hao,Hóa Kỵ]
+  #18 vietChuyenSau hoi(H4) → Phu Thê; 17280 lần; [Đào Hoa,Hồng Loan]
+  #19 vietChuyenSau hoi(H4) → Phu Thê; 17280 lần; [Đào Hoa,Hồng Loan]
+  #20 vietChuyenSau hoi(H4) → Phu Thê; 17280 lần; [Thiên Diêu]
+  #21 vietChuyenSau hoi(H4) → Phu Thê; 17280 lần; [Hóa Khoa,Hóa Lộc]
+  #22 vietChuyenSau hoi(H4) → Phu Thê; 17280 lần; [Thiên Đức,Nguyệt Đức,Giải Thần,Phúc Đức]
+  #23 vietChuyenSau hoi(H4) → Phu Thê; 17280 lần; [Thiên Mã]
+  #24 vietChuyenSau hoi(menh) → Mệnh; 17280 lần; [Thiên Khôi,Thiên Việt]
+  #25 vietChuyenSau hoi(H4) → Phu Thê; 17280 lần; [Thiên Khôi,Thiên Việt]
+  #26 vietChuyenSau hoi(H4) → Phu Thê; 17280 lần; [Văn Xương]
+  #27 vietChuyenSau hoi(H4) → Phu Thê; 17280 lần; [Văn Khúc]
+  #28 vietChuyenSau hoi(H4) → Phu Thê; 17280 lần; [Đào Hoa]
+  #29 vietChuyenSau hoi(H4) → Phu Thê; 17280 lần; [Tham Lang]
+  #30 vietChuyenSau hoi(menh) → Mệnh; 17280 lần; [Thiên Khôi,Thiên Việt,Tả Phụ,Hữu Bật]
